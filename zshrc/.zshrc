@@ -28,6 +28,7 @@ autoload -Uz compinit && compinit
 zinit cdreplay -q
 
 export PATH="$PATH:/home/novak/.dotnet/tools"
+export PATH="$HOME/.local/bin:$PATH"
 export DISPLAY=:0
 # Load device specific environment variables from .zshrc.local
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
